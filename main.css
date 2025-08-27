@@ -1,0 +1,18 @@
+button {
+    padding: 1.2%;
+    background-color: cornflowerblue;
+    border-color: cornflowerblue;
+    border-radius: 45%;
+    margin-left: 2%;
+}
+
+p {
+    font-size: 1em;
+}
+
+h1 {
+    font-size: 2.3em;
+}
+span {
+    font-size: 2em;
+}
